@@ -12,10 +12,10 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Mailchimp Publications", targets: ["Mailchimp Publications"])
+        .library(name: "Mailchimp", targets: ["Mailchimp"])
     ],
     targets: [
-        .target(name: "Mailchimp Publications")
+        .target(name: "Mailchimp")
     ],
     swiftLanguageModes: [.v6]
 )

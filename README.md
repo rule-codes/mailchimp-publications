@@ -9,11 +9,11 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 ## Install
 
 - `.package(url: "https://github.com/rule-codes/mailchimp-publications", branch: "main")`
-- `.product(name: "Mailchimp Publications", package: "mailchimp-publications")`
+- `.product(name: "Mailchimp", package: "mailchimp-publications")`
 
 ## Products
 
-- `Mailchimp Publications` (library)
+- `Mailchimp` (library)
 
 ## Platforms
 
