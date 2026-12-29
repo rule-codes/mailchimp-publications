@@ -1,6 +1,6 @@
 # mailchimp-publications
 
-Use this package when you write a package for a Mailchimp service and need the shared Mailchimp namespace to put it in.
+The Mailchimp namespace for the packages that implement Mailchimp's services. Independent of Mailchimp.
 
 Class: standard.
 
@@ -22,6 +22,12 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
+
+## Interface
+
+### Mailchimp
+
+- `Mailchimp` (enum)
 
 ## Notice
 
